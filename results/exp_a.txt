@@ -1,0 +1,3 @@
+Modalities,TrainLoss
+1,0.305764
+2,0.275484
